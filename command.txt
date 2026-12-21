@@ -1,0 +1,1 @@
+hostname; uptime; free -h; df -h /; ps aux | head -20
